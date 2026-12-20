@@ -1,0 +1,13 @@
+{
+  "name": "pynq_z2_multi_master",
+  "target": "xc7z020",
+  "ddr_peak_gbps": 3.2,
+  "fmax_mhz": 100.0,
+  "turnaround_cycles": 4,
+  "policy": "wrr",
+  "masters": [
+    {"name": "cnn_dma_rd", "burst_bytes": 512, "req_period_cycles": 45, "priority": 3, "weight": 4, "latency_budget_cycles": 250},
+    {"name": "cnn_dma_wr", "burst_bytes": 256, "req_period_cycles": 60, "priority": 2, "weight": 2, "latency_budget_cycles": 300},
+    {"name": "cpu_ctrl",   "burst_bytes": 128, "req_period_cycles": 90, "priority": 1, "weight": 1, "latency_budget_cycles": 400}
+  ]
+}

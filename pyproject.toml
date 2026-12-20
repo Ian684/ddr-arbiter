@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ddr-arbiter"
+version = "0.1.0"
+description = "Zero-dependency multi-master FPGA DDR3/HP-port arbitration, tail-latency, and starvation simulator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ddr-arbiter = "ddr_arbiter.cli:main"
